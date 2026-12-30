@@ -1,0 +1,7 @@
+﻿family,block,candidate,control,metric,n_nonzero,mean_delta,z,p,holm_p,holm_sig
+Primary: adaptive vs GA (alpha=0.98),extension,GA-SA-Ad_a098,GA_a098,accuracy_pp,9,0.0585,0.2993,0.7646789817609645,1.0,No
+Primary: adaptive vs GA (alpha=0.98),extension,GA-SA-Ad_a098,GA_a098,features,12,0.25,0.7002,0.483817602868274,1.0,No
+Primary: adaptive vs GA (alpha=0.98),extension,GA-SA-Ad_a098,GA_a098,recall_pp,8,0.1562,0.3015,0.763024600552995,1.0,No
+Secondary: adaptive vs fixed SA (alpha=0.99),extension,GA-SA-Ad_a099,GA-SA,accuracy_pp,10,-0.3216,-1.3989,0.16182949105978617,0.6473179642391447,No
+Secondary: adaptive vs fixed SA (alpha=0.99),extension,GA-SA-Ad_a099,GA-SA,features,15,-0.95,-1.6775,0.09345178739789597,0.46725893698947985,No
+Secondary: adaptive vs fixed SA (alpha=0.99),extension,GA-SA-Ad_a099,GA-SA,recall_pp,14,-0.9375,-2.2943,0.02177491010557615,0.1306494606334569,No

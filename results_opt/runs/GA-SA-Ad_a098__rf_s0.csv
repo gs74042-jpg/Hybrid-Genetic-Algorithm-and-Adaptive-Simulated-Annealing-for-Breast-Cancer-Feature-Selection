@@ -1,0 +1,2 @@
+method,classifier,seed,accuracy,recall,specificity,precision,f1,auc,n_features,runtime_s,fitness_evals,cv_evals,sa_triggers,mask
+GA-SA-Ad_a098,rf,0,0.9532163742690059,0.9375,0.9626168224299065,0.9375,0.9375,0.986857476635514,11,558.307,2775,1758,15,010011000101001000010001101001
